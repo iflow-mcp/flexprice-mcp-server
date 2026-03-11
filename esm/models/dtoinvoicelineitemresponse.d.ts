@@ -1,0 +1,45 @@
+import * as z from "zod";
+import { CommitmentInfo } from "./commitmentinfo.js";
+import { DtoSourceUsageItem } from "./dtosourceusageitem.js";
+import { DtoUsageBreakdownItem } from "./dtousagebreakdownitem.js";
+import { Status } from "./status.js";
+export type DtoInvoiceLineItemResponse = {
+    amount?: string | undefined;
+    commitment_info?: CommitmentInfo | undefined;
+    created_at?: string | undefined;
+    created_by?: string | undefined;
+    currency?: string | undefined;
+    customer_id?: string | undefined;
+    display_name?: string | undefined;
+    entity_id?: string | undefined;
+    entity_type?: string | undefined;
+    environment_id?: string | undefined;
+    id?: string | undefined;
+    invoice_id?: string | undefined;
+    invoice_level_discount?: string | undefined;
+    line_item_discount?: string | undefined;
+    metadata?: {
+        [k: string]: string;
+    } | undefined;
+    meter_display_name?: string | undefined;
+    meter_id?: string | undefined;
+    period_end?: string | undefined;
+    period_start?: string | undefined;
+    plan_display_name?: string | undefined;
+    prepaid_credits_applied?: string | undefined;
+    price_id?: string | undefined;
+    price_type?: string | undefined;
+    price_unit?: string | undefined;
+    price_unit_amount?: string | undefined;
+    price_unit_id?: string | undefined;
+    quantity?: string | undefined;
+    status?: Status | undefined;
+    subscription_id?: string | undefined;
+    tenant_id?: string | undefined;
+    updated_at?: string | undefined;
+    updated_by?: string | undefined;
+    usage_analytics?: Array<DtoSourceUsageItem> | undefined;
+    usage_breakdown?: Array<DtoUsageBreakdownItem> | undefined;
+};
+export declare const DtoInvoiceLineItemResponse$zodSchema: z.ZodType<DtoInvoiceLineItemResponse>;
+//# sourceMappingURL=dtoinvoicelineitemresponse.d.ts.map

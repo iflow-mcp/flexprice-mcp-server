@@ -1,0 +1,1 @@
+{"version":3,"file":"dtobulkingesteventrequest.d.ts","sourceRoot":"","sources":["../../src/models/dtobulkingesteventrequest.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EACL,qBAAqB,EAEtB,MAAM,4BAA4B,CAAC;AAEpC,MAAM,MAAM,yBAAyB,GAAG;IACtC,MAAM,EAAE,KAAK,CAAC,qBAAqB,CAAC,CAAC;CACtC,CAAC;AAEF,eAAO,MAAM,mCAAmC,EAAE,CAAC,CAAC,OAAO,CACzD,yBAAyB,CAGzB,CAAC"}

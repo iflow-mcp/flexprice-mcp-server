@@ -1,0 +1,1 @@
+{"version":3,"file":"dtocreatebulkpricerequest.d.ts","sourceRoot":"","sources":["../../src/models/dtocreatebulkpricerequest.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EACL,qBAAqB,EAEtB,MAAM,4BAA4B,CAAC;AAEpC,MAAM,MAAM,yBAAyB,GAAG;IAAE,KAAK,EAAE,KAAK,CAAC,qBAAqB,CAAC,CAAA;CAAE,CAAC;AAEhF,eAAO,MAAM,mCAAmC,EAAE,CAAC,CAAC,OAAO,CACzD,yBAAyB,CAGzB,CAAC"}

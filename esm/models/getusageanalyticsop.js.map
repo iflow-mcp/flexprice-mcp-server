@@ -1,0 +1,1 @@
+{"version":3,"file":"getusageanalyticsop.js","sourceRoot":"","sources":["../../src/models/getusageanalyticsop.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EAEL,sCAAsC,GACvC,MAAM,mCAAmC,CAAC;AAC3C,OAAO,EAEL,6BAA6B,GAC9B,MAAM,0BAA0B,CAAC;AAMlC,MAAM,CAAC,MAAM,mCAAmC,GAE5C,CAAC,CAAC,KAAK,CAAC;IACV,sCAAsC;IACtC,6BAA6B;CAC9B,CAAC,CAAC"}

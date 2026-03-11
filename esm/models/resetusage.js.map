@@ -1,0 +1,1 @@
+{"version":3,"file":"resetusage.js","sourceRoot":"","sources":["../../src/models/resetusage.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AAGzB,MAAM,CAAC,MAAM,UAAU,GAAG;IACxB,aAAa,EAAE,gBAAgB;IAC/B,KAAK,EAAE,OAAO;CACN,CAAC;AAGX,MAAM,CAAC,MAAM,oBAAoB,GAAG,CAAC,CAAC,IAAI,CAAC;IACzC,gBAAgB;IAChB,OAAO;CACR,CAAC,CAAC"}

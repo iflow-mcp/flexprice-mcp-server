@@ -1,0 +1,284 @@
+2026-03-11 03:16:07,038 - INFO - 🚀 启动MCP服务器: node /app/auto-mcp-upload/data/21262/esm/mcp-server/mcp-server.js start --server-url https://us.api.flexprice.io/v1 --api-key-auth test-key-12345
+2026-03-11 03:16:09,041 - INFO - ✅ MCP服务器启动成功
+2026-03-11 03:16:09,042 - INFO - 📤 发送请求: initialize
+2026-03-11 03:16:09,048 - INFO - 📥 收到响应: 1
+2026-03-11 03:16:09,048 - INFO - ✅ 初始化成功
+2026-03-11 03:16:09,049 - INFO - 📤 发送请求: tools/list
+2026-03-11 03:16:09,062 - INFO - 📥 收到响应: 2
+2026-03-11 03:16:09,063 - INFO - 🛠️  成功获取到 45 个工具:
+2026-03-11 03:16:09,063 - INFO -    1. update-customer
+2026-03-11 03:16:09,063 - INFO -       描述: Update customer
+
+Use when updating customer details (e.g. name, email, or metadata). Identify by id or external_customer_id.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    2. create-customer
+2026-03-11 03:16:09,063 - INFO -       描述: Create customer
+
+Use when onboarding a new billing customer (e.g. sign-up or CRM sync). Ideal for linking via external_customer_id to your app's user id.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    3. get-customer-by-external-id
+2026-03-11 03:16:09,063 - INFO -       描述: Get customer by external ID
+
+Use when resolving a customer by your app's id (e.g. from your user table). Ideal for integrations that key by external id.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    4. query-customer
+2026-03-11 03:16:09,063 - INFO -       描述: Query customers
+
+Use when listing or searching customers (e.g. admin CRM or reporting). Returns a paginated list; supports filtering and sorting.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    5. get-customer-usage-summary
+2026-03-11 03:16:09,063 - INFO -       描述: Get customer usage summary
+
+Use when showing a customer's usage (e.g. portal or overage alerts). Identify by customer_id or customer_lookup_key; supports filters.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    6. get-customer
+2026-03-11 03:16:09,063 - INFO -       描述: Get customer
+
+Use when you need to load a single customer (e.g. for a billing portal or to attach a subscription).
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    7. delete-customer
+2026-03-11 03:16:09,063 - INFO -       描述: Delete customer
+
+Use when removing a customer (e.g. GDPR or churn). Returns 204 No Content on success.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    8. get-customer-entitlements
+2026-03-11 03:16:09,063 - INFO -       描述: Get customer entitlements
+
+Use when checking what a customer can access (e.g. feature gating or usage limits). Supports optional filters (feature_ids, subscription_ids).
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    9. get-customer-upcoming-grants
+2026-03-11 03:16:09,063 - INFO -       描述: Get upcoming credit grant applications
+
+Use when showing upcoming or pending credits for a customer (e.g. in a portal or for forecasting).
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    10. get-customer-invoice-summary
+2026-03-11 03:16:09,063 - INFO -       描述: Get customer invoice summary
+
+Use when showing a customer's invoice overview (e.g. billing portal or balance summary). Includes totals and multi-currency breakdown.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    11. create-invoice
+2026-03-11 03:16:09,063 - INFO -       描述: Create one-off invoice
+
+Use when creating a manual or one-off invoice (e.g. custom charge or non-recurring billing). Invoice is created in draft; finalize when ready.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    12. get-invoice-preview
+2026-03-11 03:16:09,063 - INFO -       描述: Get invoice preview
+
+Use when showing a customer what they will be charged (e.g. preview before checkout or plan change). No invoice is created.
+2026-03-11 03:16:09,063 - INFO -       参数: ['request']
+2026-03-11 03:16:09,063 - INFO - 
+2026-03-11 03:16:09,063 - INFO -    13. query-invoice
+2026-03-11 03:16:09,064 - INFO -       描述: Query invoices
+
+Use when listing or searching invoices (e.g. admin view or customer history). Returns a paginated list; supports filtering by customer, status, date range.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    14. get-invoice
+2026-03-11 03:16:09,064 - INFO -       描述: Get invoice
+
+Use when loading an invoice for display or editing (e.g. portal or reconciliation). Supports group_by for usage breakdown and force_runtime_recalculation.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    15. update-invoice
+2026-03-11 03:16:09,064 - INFO -       描述: Update invoice
+
+Use when updating invoice metadata or due date (e.g. PDF URL, net terms). For paid invoices only safe fields can be updated.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    16. trigger-invoice-comms-webhook
+2026-03-11 03:16:09,064 - INFO -       描述: Trigger invoice communication webhook
+
+Use when sending an invoice to the customer (e.g. trigger email or Slack). Payload includes full invoice details for your integration.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    17. finalize-invoice
+2026-03-11 03:16:09,064 - INFO -       描述: Finalize invoice
+
+Use when locking an invoice for payment (e.g. after review). Once finalized, line items are locked; invoice can be paid or voided.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    18. update-invoice-payment-status
+2026-03-11 03:16:09,064 - INFO -       描述: Update invoice payment status
+
+Use when reconciling payment status from an external gateway or manual entry (e.g. mark paid after bank confirmation).
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    19. attempt-invoice-payment
+2026-03-11 03:16:09,064 - INFO -       描述: Attempt invoice payment
+
+Use when paying an invoice with the customer's wallet balance (e.g. prepaid credits or balance applied at checkout).
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    20. get-invoice-pdf
+2026-03-11 03:16:09,064 - INFO -       描述: Get invoice PDF
+
+Use when delivering an invoice PDF to the customer (e.g. email attachment or download). Use url=true for a presigned URL instead of binary.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    21. recalculate-invoice
+2026-03-11 03:16:09,064 - INFO -       描述: Recalculate invoice (voided invoice)
+
+Starts an async workflow that creates a fresh replacement invoice for a voided SUBSCRIPTION invoice (same billing period). Returns workflow_id and run_id; poll workflow status or GET the new invoice via recalculated_invoice_id after completion.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    22. recalculate-invoice-v2
+2026-03-11 03:16:09,064 - INFO -       描述: Recalculate draft invoice (v2)
+
+Recalculates a draft SUBSCRIPTION invoice in-place (replaces line items, reapplies credits/coupons/taxes). Use when subscription or usage data changed before finalizing.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    23. void-invoice
+2026-03-11 03:16:09,064 - INFO -       描述: Void invoice
+
+Use when cancelling an invoice (e.g. order cancelled or duplicate). Only unpaid invoices can be voided.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    24. ingest-event
+2026-03-11 03:16:09,064 - INFO -       描述: Ingest event
+
+Use when sending a single usage event from your app (e.g. one API call or one GB stored). Events are processed asynchronously; returns 202 with event_id.
+2026-03-11 03:16:09,064 - INFO -       参数: ['request']
+2026-03-11 03:16:09,064 - INFO - 
+2026-03-11 03:16:09,064 - INFO -    25. get-usage-analytics
+2026-03-11 03:16:09,064 - INFO -       描述: Get usage analytics
+
+Use when building analytics views (e.g. usage by feature or customer over time). Supports filtering, grouping, and time-series breakdown.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    26. ingest-events-bulk
+2026-03-11 03:16:09,065 - INFO -       描述: Bulk ingest events
+
+Use when batching usage events (e.g. backfill or high-volume ingestion). More efficient than single event calls; returns 202 when accepted.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    27. get-huggingface-inference-data
+2026-03-11 03:16:09,065 - INFO -       描述: Get Hugging Face inference data
+
+Use when fetching Hugging Face inference usage or billing data (e.g. for HF-specific reporting or reconciliation).
+2026-03-11 03:16:09,065 - INFO -       参数: []
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    28. list-raw-events
+2026-03-11 03:16:09,065 - INFO -       描述: List raw events
+
+Use when debugging ingestion or exporting raw event data (e.g. support or audit). Returns a paginated list; supports time range and sorting.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    29. get-usage-statistics
+2026-03-11 03:16:09,065 - INFO -       描述: Get usage statistics
+
+Use when building usage reports or dashboards across events. Supports filters and grouping; defaults to last 7 days if no range provided.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    30. get-usage-by-meter
+2026-03-11 03:16:09,065 - INFO -       描述: Get usage by meter
+
+Use when showing usage for a specific meter (e.g. dashboard or overage check). Supports time range, filters, and grouping by customer or subscription.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    31. get-event
+2026-03-11 03:16:09,065 - INFO -       描述: Get event
+
+Use when debugging a specific event (e.g. why it failed or how it was aggregated). Includes processing status and debug info.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    32. create-plan
+2026-03-11 03:16:09,065 - INFO -       描述: Create plan
+
+Use when defining a new pricing plan (e.g. Free, Pro, Enterprise). Attach prices and entitlements; customers subscribe to plans.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    33. query-plan
+2026-03-11 03:16:09,065 - INFO -       描述: Query plans
+
+Use when listing or searching plans (e.g. plan picker or admin catalog). Returns a paginated list; supports filtering and sorting.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    34. get-plan
+2026-03-11 03:16:09,065 - INFO -       描述: Get plan
+
+Use when you need to load a single plan (e.g. for display or to create a subscription).
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    35. update-plan
+2026-03-11 03:16:09,065 - INFO -       描述: Update plan
+
+Use when changing plan details (e.g. name, interval, or metadata). Partial update supported.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    36. delete-plan
+2026-03-11 03:16:09,065 - INFO -       描述: Delete plan
+
+Use when retiring a plan (e.g. end-of-life). Existing subscriptions may be affected. Returns 200 with success message.
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    37. plans-post-plans-id-clone
+2026-03-11 03:16:09,065 - INFO -       描述: Clone a plan
+
+Clone an existing plan, copying its active prices, published entitlements, and published credit grants
+2026-03-11 03:16:09,065 - INFO -       参数: ['request']
+2026-03-11 03:16:09,065 - INFO - 
+2026-03-11 03:16:09,065 - INFO -    38. sync-plan-prices
+2026-03-11 03:16:09,066 - INFO -       描述: Synchronize plan prices
+
+Use when you have changed plan prices and need to push them to all active subscriptions (e.g. global price update). Returns workflow ID.
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    39. create-price
+2026-03-11 03:16:09,066 - INFO -       描述: Create price
+
+Use when adding a new price to a plan or catalog (e.g. per-seat, flat, or metered). Ideal for both simple and usage-based pricing.
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    40. create-prices-bulk
+2026-03-11 03:16:09,066 - INFO -       描述: Create prices in bulk
+
+Use when creating many prices at once (e.g. importing a catalog or setting up a plan with multiple tiers).
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    41. get-price-by-lookup-key
+2026-03-11 03:16:09,066 - INFO -       描述: Get price by lookup key
+
+Use when resolving a price by external id (e.g. from your catalog or CMS). Ideal for integrations.
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    42. query-price
+2026-03-11 03:16:09,066 - INFO -       描述: Query prices
+
+Use when listing or searching prices (e.g. plan builder or catalog). Returns a paginated list; supports filtering and sorting.
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    43. get-price
+2026-03-11 03:16:09,066 - INFO -       描述: Get price
+
+Use when you need to load a single price (e.g. for display or editing). Response includes expanded meter and price unit when applicable.
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    44. update-price
+2026-03-11 03:16:09,066 - INFO -       描述: Update price
+
+Use when changing price configuration (e.g. amount, billing scheme, or metadata).
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO -    45. delete-price
+2026-03-11 03:16:09,066 - INFO -       描述: Delete price
+
+Use when retiring a price (e.g. end-of-life or replacement). Optional effective date or cascade for subscriptions.
+2026-03-11 03:16:09,066 - INFO -       参数: ['request']
+2026-03-11 03:16:09,066 - INFO - 
+2026-03-11 03:16:09,066 - INFO - 🎉 所有测试通过！
+2026-03-11 03:16:09,077 - INFO - 🧹 服务器进程已清理
+
+🔄 开始测试...
+
+✅ 测试成功！MCP服务器可以正常调用list_tools

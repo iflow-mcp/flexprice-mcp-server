@@ -1,0 +1,37 @@
+import * as z from "zod";
+import { DtoAddonResponse } from "./dtoaddonresponse.js";
+import { DtoFeatureResponse } from "./dtofeatureresponse.js";
+import { DtoPlanResponse } from "./dtoplanresponse.js";
+import { EntitlementEntityType } from "./entitlemententitytype.js";
+import { EntitlementUsageResetPeriod } from "./entitlementusageresetperiod.js";
+import { FeatureType } from "./featuretype.js";
+import { Status } from "./status.js";
+export type DtoEntitlementResponse = {
+    addon?: DtoAddonResponse | undefined;
+    created_at?: string | undefined;
+    created_by?: string | undefined;
+    display_order?: number | undefined;
+    end_date?: string | undefined;
+    entity_id?: string | undefined;
+    entity_type?: EntitlementEntityType | undefined;
+    environment_id?: string | undefined;
+    feature?: DtoFeatureResponse | undefined;
+    feature_id?: string | undefined;
+    feature_type?: FeatureType | undefined;
+    id?: string | undefined;
+    is_enabled?: boolean | undefined;
+    is_soft_limit?: boolean | undefined;
+    parent_entitlement_id?: string | undefined;
+    plan?: DtoPlanResponse | undefined;
+    plan_id?: string | undefined;
+    start_date?: string | undefined;
+    static_value?: string | undefined;
+    status?: Status | undefined;
+    tenant_id?: string | undefined;
+    updated_at?: string | undefined;
+    updated_by?: string | undefined;
+    usage_limit?: number | undefined;
+    usage_reset_period?: EntitlementUsageResetPeriod | undefined;
+};
+export declare const DtoEntitlementResponse$zodSchema: z.ZodType<DtoEntitlementResponse>;
+//# sourceMappingURL=dtoentitlementresponse.d.ts.map

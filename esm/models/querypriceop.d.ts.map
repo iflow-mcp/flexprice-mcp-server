@@ -1,0 +1,1 @@
+{"version":3,"file":"querypriceop.d.ts","sourceRoot":"","sources":["../../src/models/querypriceop.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EACL,qBAAqB,EAEtB,MAAM,4BAA4B,CAAC;AACpC,OAAO,EACL,mBAAmB,EAEpB,MAAM,0BAA0B,CAAC;AAElC,MAAM,MAAM,kBAAkB,GAAG,qBAAqB,GAAG,mBAAmB,CAAC;AAE7E,eAAO,MAAM,4BAA4B,EAAE,CAAC,CAAC,OAAO,CAAC,kBAAkB,CAInE,CAAC"}

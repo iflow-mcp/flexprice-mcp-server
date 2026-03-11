@@ -1,0 +1,1 @@
+{"version":3,"file":"ingesteventsbulkop.d.ts","sourceRoot":"","sources":["../../src/models/ingesteventsbulkop.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EACL,mBAAmB,EAEpB,MAAM,0BAA0B,CAAC;AAElC,MAAM,MAAM,wBAAwB,GAChC;IAAE,CAAC,CAAC,EAAE,MAAM,GAAG,MAAM,CAAA;CAAE,GACvB,mBAAmB,CAAC;AAExB,eAAO,MAAM,kCAAkC,EAAE,CAAC,CAAC,OAAO,CACxD,wBAAwB,CAMxB,CAAC"}

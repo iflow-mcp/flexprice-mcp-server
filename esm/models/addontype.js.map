@@ -1,0 +1,1 @@
+{"version":3,"file":"addontype.js","sourceRoot":"","sources":["../../src/models/addontype.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AAGzB,MAAM,CAAC,MAAM,SAAS,GAAG;IACvB,OAAO,EAAE,SAAS;IAClB,gBAAgB,EAAE,mBAAmB;CAC7B,CAAC;AAGX,MAAM,CAAC,MAAM,mBAAmB,GAAG,CAAC,CAAC,IAAI,CAAC;IACxC,SAAS;IACT,mBAAmB;CACpB,CAAC,CAAC"}

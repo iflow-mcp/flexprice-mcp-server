@@ -1,0 +1,1 @@
+{"version":3,"file":"prorationbehavior.js","sourceRoot":"","sources":["../../src/models/prorationbehavior.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AAGzB,MAAM,CAAC,MAAM,iBAAiB,GAAG;IAC/B,gBAAgB,EAAE,mBAAmB;IACrC,IAAI,EAAE,MAAM;CACJ,CAAC;AAGX,MAAM,CAAC,MAAM,2BAA2B,GAAG,CAAC,CAAC,IAAI,CAAC;IAChD,mBAAmB;IACnB,MAAM;CACP,CAAC,CAAC"}

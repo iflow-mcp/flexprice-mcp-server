@@ -1,0 +1,44 @@
+import * as z from "zod";
+import { DtoCreateInvoiceLineItemRequest } from "./dtocreateinvoicelineitemrequest.js";
+import { DtoInvoiceCoupon } from "./dtoinvoicecoupon.js";
+import { DtoInvoiceLineItemCoupon } from "./dtoinvoicelineitemcoupon.js";
+import { DtoTaxRateOverride } from "./dtotaxrateoverride.js";
+import { DtoTaxRateResponse } from "./dtotaxrateresponse.js";
+import { InvoiceBillingReason } from "./invoicebillingreason.js";
+import { InvoiceStatus } from "./invoicestatus.js";
+import { InvoiceType } from "./invoicetype.js";
+import { PaymentStatus } from "./paymentstatus.js";
+export type DtoCreateInvoiceRequest = {
+    amount_due: string;
+    amount_paid?: string | undefined;
+    billing_period?: string | undefined;
+    billing_reason?: InvoiceBillingReason | undefined;
+    coupons?: Array<string> | undefined;
+    currency: string;
+    customer_id: string;
+    description?: string | undefined;
+    due_date?: string | undefined;
+    idempotency_key?: string | undefined;
+    invoice_coupons?: Array<DtoInvoiceCoupon> | undefined;
+    invoice_number?: string | undefined;
+    invoice_pdf_url?: string | undefined;
+    invoice_status?: InvoiceStatus | undefined;
+    invoice_type?: InvoiceType | undefined;
+    line_item_coupons?: Array<DtoInvoiceLineItemCoupon> | undefined;
+    line_items?: Array<DtoCreateInvoiceLineItemRequest> | undefined;
+    metadata?: {
+        [k: string]: string;
+    } | undefined;
+    payment_status?: PaymentStatus | undefined;
+    period_end?: string | undefined;
+    period_start?: string | undefined;
+    prepared_tax_rates?: Array<DtoTaxRateResponse> | undefined;
+    subscription_id?: string | undefined;
+    subtotal: string;
+    tax_rate_overrides?: Array<DtoTaxRateOverride> | undefined;
+    tax_rates?: Array<string> | undefined;
+    total: string;
+    total_prepaid_applied?: string | undefined;
+};
+export declare const DtoCreateInvoiceRequest$zodSchema: z.ZodType<DtoCreateInvoiceRequest>;
+//# sourceMappingURL=dtocreateinvoicerequest.d.ts.map

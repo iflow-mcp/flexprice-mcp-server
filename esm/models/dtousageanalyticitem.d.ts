@@ -1,0 +1,48 @@
+import * as z from "zod";
+import { AggregationType } from "./aggregationtype.js";
+import { CommitmentInfo } from "./commitmentinfo.js";
+import { DtoPriceResponse } from "./dtopriceresponse.js";
+import { DtoUsageAnalyticPoint } from "./dtousageanalyticpoint.js";
+import { GithubComFlexpriceFlexpriceInternalDomainAddonAddon } from "./githubcomflexpriceflexpriceinternaldomainaddonaddon.js";
+import { GithubComFlexpriceFlexpriceInternalDomainFeatureFeature } from "./githubcomflexpriceflexpriceinternaldomainfeaturefeature.js";
+import { GithubComFlexpriceFlexpriceInternalDomainPlanPlan } from "./githubcomflexpriceflexpriceinternaldomainplanplan.js";
+import { MeterMeter } from "./metermeter.js";
+import { ReportingUnit } from "./reportingunit.js";
+import { SubscriptionSubscriptionLineItem } from "./subscriptionsubscriptionlineitem.js";
+import { WindowSize } from "./windowsize.js";
+export type DtoUsageAnalyticItem = {
+    add_on_id?: string | undefined;
+    addon?: GithubComFlexpriceFlexpriceInternalDomainAddonAddon | undefined;
+    aggregation_type?: AggregationType | undefined;
+    commitment_info?: CommitmentInfo | undefined;
+    currency?: string | undefined;
+    event_count?: number | undefined;
+    event_name?: string | undefined;
+    feature?: GithubComFlexpriceFlexpriceInternalDomainFeatureFeature | undefined;
+    feature_id?: string | undefined;
+    meter?: MeterMeter | undefined;
+    meter_id?: string | undefined;
+    name?: string | undefined;
+    plan?: GithubComFlexpriceFlexpriceInternalDomainPlanPlan | undefined;
+    plan_id?: string | undefined;
+    points?: Array<DtoUsageAnalyticPoint> | undefined;
+    price?: DtoPriceResponse | undefined;
+    price_id?: string | undefined;
+    properties?: {
+        [k: string]: string;
+    } | undefined;
+    reporting_unit?: ReportingUnit | undefined;
+    source?: string | undefined;
+    sources?: Array<string> | undefined;
+    sub_line_item_id?: string | undefined;
+    subscription_id?: string | undefined;
+    subscription_line_item?: SubscriptionSubscriptionLineItem | undefined;
+    total_cost?: string | undefined;
+    total_usage?: string | undefined;
+    total_usage_display?: string | undefined;
+    unit?: string | undefined;
+    unit_plural?: string | undefined;
+    window_size?: WindowSize | undefined;
+};
+export declare const DtoUsageAnalyticItem$zodSchema: z.ZodType<DtoUsageAnalyticItem>;
+//# sourceMappingURL=dtousageanalyticitem.d.ts.map

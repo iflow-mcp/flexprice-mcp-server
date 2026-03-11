@@ -1,0 +1,1 @@
+{"version":3,"file":"aggregationtype.d.ts","sourceRoot":"","sources":["../../src/models/aggregationtype.ts"],"names":[],"mappings":"AAIA,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EAAE,UAAU,EAAE,MAAM,mBAAmB,CAAC;AAE/C,eAAO,MAAM,eAAe;;;;;;;;;CASlB,CAAC;AACX,MAAM,MAAM,eAAe,GAAG,UAAU,CAAC,OAAO,eAAe,CAAC,CAAC;AAEjE,eAAO,MAAM,yBAAyB;;;;;;;;;EASpC,CAAC"}

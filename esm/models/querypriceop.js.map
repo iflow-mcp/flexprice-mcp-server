@@ -1,0 +1,1 @@
+{"version":3,"file":"querypriceop.js","sourceRoot":"","sources":["../../src/models/querypriceop.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EAEL,+BAA+B,GAChC,MAAM,4BAA4B,CAAC;AACpC,OAAO,EAEL,6BAA6B,GAC9B,MAAM,0BAA0B,CAAC;AAIlC,MAAM,CAAC,MAAM,4BAA4B,GAAkC,CAAC;KACzE,KAAK,CAAC;IACL,+BAA+B;IAC/B,6BAA6B;CAC9B,CAAC,CAAC"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"querycustomerop.js","sourceRoot":"","sources":["../../src/models/querycustomerop.ts"],"names":[],"mappings":"AAAA;;GAEG;AAEH,OAAO,KAAK,CAAC,MAAM,KAAK,CAAC;AACzB,OAAO,EAEL,kCAAkC,GACnC,MAAM,+BAA+B,CAAC;AACvC,OAAO,EAEL,6BAA6B,GAC9B,MAAM,0BAA0B,CAAC;AAMlC,MAAM,CAAC,MAAM,+BAA+B,GAC1C,CAAC,CAAC,KAAK,CAAC;IACN,kCAAkC;IAClC,6BAA6B;CAC9B,CAAC,CAAC"}
